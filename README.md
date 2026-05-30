@@ -1,0 +1,1 @@
+# Optimization-Methods-for-Human-Scene-Interaction-Reconstruction-Based-on-Gaussian-Representation
